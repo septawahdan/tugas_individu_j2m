@@ -39,12 +39,10 @@
                             Profile Mahasiswa
                         </h2>
 
-                        <img
-                            src="images/karya asep.png"
-                            alt="Foto Profile"
+                       <img src="{{ asset('images/monyet.png') }}"
+                            alt="Foto Profil"
                             class="img-fluid rounded-circle mt-3"
-                            style="width: 150px; height: 150px; object-fit: cover;"
-                        >
+                            style="width: 150px; height: 150px; object-fit: cover;">
 
                     </div>
 
