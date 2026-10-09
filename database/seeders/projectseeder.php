@@ -19,7 +19,7 @@ class projectseeder extends Seeder
             'description' => 'aplikasi berbasis wab untuk pengelolaan data mahasiswa,
             jadwal kuliah',
             'teknologi' => 'canggih',
-            'image' => 'monyet.jpg',
+            'image' => 'project1.jpg',
             'status' => 'in project',
         ],
          [
@@ -27,7 +27,7 @@ class projectseeder extends Seeder
             'description' => 'aplikasi berbasis wab untuk pengelolaan data mahasiswa,
             jadwal kuliah',
             'teknologi' => 'canggih',
-            'image' => 'monyet.jpg',
+            'image' => 'project2.jpg',
             'status' => 'in project',
         ],
          [
@@ -35,7 +35,7 @@ class projectseeder extends Seeder
             'description' => 'aplikasi berbasis wab untuk pengelolaan data mahasiswa,
             jadwal kuliah',
             'teknologi' => 'canggih',
-            'image' => 'monyet.jpg',
+            'image' => 'project3.jpg',
             'status' => 'in project',
         ],
          [
@@ -43,7 +43,7 @@ class projectseeder extends Seeder
             'description' => 'aplikasi berbasis wab untuk pengelolaan data mahasiswa,
             jadwal kuliah',
             'teknologi' => 'canggih',
-            'image' => 'monyet.jpg',
+            'image' => 'project4.jpg',
             'status' => 'in project',
         ],
          [
@@ -51,7 +51,7 @@ class projectseeder extends Seeder
             'description' => 'aplikasi berbasis wab untuk pengelolaan data mahasiswa,
             jadwal kuliah',
             'teknologi' => 'canggih',
-            'image' => 'monyet.jpg',
+            'image' => 'project5.jpg',
             'status' => 'in project',
         ],
          [
@@ -59,7 +59,7 @@ class projectseeder extends Seeder
             'description' => 'aplikasi berbasis wab untuk pengelolaan data mahasiswa,
             jadwal kuliah',
             'teknologi' => 'canggih',
-            'image' => 'monyet.jpg',
+            'image' => 'project6.jpg',
             'status' => 'in project',
         ],
          [
@@ -67,7 +67,7 @@ class projectseeder extends Seeder
             'description' => 'aplikasi berbasis wab untuk pengelolaan data mahasiswa,
             jadwal kuliah',
             'teknologi' => 'canggih',
-            'image' => 'monyet.jpg',
+            'image' => 'project7.jpg',
             'status' => 'in project',
         ],
          [
@@ -75,7 +75,7 @@ class projectseeder extends Seeder
             'description' => 'aplikasi berbasis wab untuk pengelolaan data mahasiswa,
             jadwal kuliah',
             'teknologi' => 'canggih',
-            'image' => 'monyet.jpg',
+            'image' => 'project8.jpg',
             'status' => 'in project',
         ],
          [
@@ -83,7 +83,7 @@ class projectseeder extends Seeder
             'description' => 'aplikasi berbasis wab untuk pengelolaan data mahasiswa,
             jadwal kuliah',
             'teknologi' => 'canggih',
-            'image' => 'monyet.jpg',
+            'image' => 'project9.jpg',
             'status' => 'in project',
         ],
          [
@@ -91,7 +91,7 @@ class projectseeder extends Seeder
             'description' => 'aplikasi berbasis wab untuk pengelolaan data mahasiswa,
             jadwal kuliah',
             'teknologi' => 'canggih',
-            'image' => 'monyet.jpg',
+            'image' => 'project10.jpg',
             'status' => 'in project',
         ],
          [
@@ -99,7 +99,7 @@ class projectseeder extends Seeder
             'description' => 'aplikasi berbasis wab untuk pengelolaan data mahasiswa,
             jadwal kuliah',
             'teknologi' => 'canggih',
-            'image' => 'monyet.jpg',
+            'image' => 'project10.jpg',
             'status' => 'in project',
         ],
 
