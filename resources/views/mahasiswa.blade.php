@@ -1,98 +1,71 @@
-<!DOCTYPE html>
-<html lang="id">
+@extends('layouts.app')
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+@section('title', 'Profile J2M')
 
-    <title>Profile Mahasiswa</title>
+@section('content')
+<div class="container mt-5 mb-5">
 
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-        rel="stylesheet">
-</head>
+    <div class="text-center mb-4">
+        <h2 class="fw-bold">
+            Profile <span style="color: #dc3545;">J2M</span>
+        </h2>
 
-<body class="bg-light d-flex flex-column min-vh-100">
+        <p class="text-secondary">
+            Profil usaha J2M Custom Jok Motor
+        </p>
+    </div>
 
-    <!-- Navbar -->
-    <nav class="navbar bg-primary shadow-sm">
-        <div class="container">
-            <a class="navbar-brand text-white" href="#">
-                Profile Mahasiswa
-            </a>
-        </div>
-    </nav>
+    <div class="row justify-content-center">
+        <div class="col-md-8">
 
-    <!-- Content -->
-    <div class="container my-5">
+            <div class="card shadow-sm">
+                <div class="card-body text-center p-4">
 
-        <div class="row justify-content-center">
+                    <h1 class="fw-bold">
+                        <span style="color: #dc3545;">J2M</span>
+                    </h1>
 
-            <div class="col-md-6">
+                    <h5 class="mb-4">CUSTOM JOK MOTOR</h5>
 
-                <div class="card shadow-sm border-0">
+                    <hr>
 
-                    <!-- Header -->
-                    <div class="card-header bg-white text-center py-4">
+                    <div class="text-start">
+                        <p>
+                            <strong>Nama Usaha:</strong>
+                            J2M Custom Jok Motor
+                        </p>
 
-                        <h2 class="card-title mb-0">
-                            Profile Mahasiswa
-                        </h2>
+                        <p>
+                            <strong>Bidang Usaha:</strong>
+                            Jasa custom jok motor
+                        </p>
 
-                       <img src="{{ asset('images/monyet.png') }}"
-                            alt="Foto Profil"
-                            class="img-fluid rounded-circle mt-3"
-                            style="width: 150px; height: 150px; object-fit: cover;">
+                        <p>
+                            <strong>Produk:</strong>
+                            Custom jok, variasi desain, dan pelapis jok motor
+                        </p>
 
+                        <p>
+                            <strong>Keunggulan:</strong>
+                            Desain sesuai keinginan pelanggan dan pengerjaan rapi
+                        </p>
+
+                        <p>
+                            <strong>Slogan:</strong>
+                            Nyaman Dipakai, Keren Dilihat
+                        </p>
                     </div>
 
-                    <!-- Data Mahasiswa -->
-                    <div class="card-body">
-
-                        <ul class="list-group list-group-flush">
-
-                            <li class="list-group-item">
-                                <strong>Nama:</strong>
-                                {{ $mahasiswa['nama'] }}
-                            </li>
-
-                            <li class="list-group-item">
-                                <strong>NIM:</strong>
-                                {{ $mahasiswa['nim'] }}
-                            </li>
-
-                            <li class="list-group-item">
-                                <strong>Prodi:</strong>
-                                {{ $mahasiswa['prodi'] }}
-                            </li>
-
-                            <li class="list-group-item">
-                                <strong>Kampus:</strong>
-                                {{ $mahasiswa['kampus'] }}
-                            </li>
-
-                        </ul>
-
-                    </div>
+                    <a href="{{ url('/project') }}"
+                       class="btn btn-danger mt-3">
+                        Lihat Produk Jok
+                    </a>
 
                 </div>
-
             </div>
 
         </div>
-
     </div>
 
-    <!-- Footer -->
-    <footer class="bg-white text-center py-3 mt-auto">
-
-        <p class="mb-0">
-            &copy; 2026 Profile Mahasiswa.
-            All rights reserved.
-        </p>
-
-    </footer>
-
-</body>
-
-</html>
+</div>
+@endsection

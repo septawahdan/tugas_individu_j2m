@@ -1,38 +1,74 @@
 @extends('layouts.app')
 
-@section('title', 'Project Detail - ' . $project->title)
+@section('title', 'Detail Produk Jok')
 
 @section('content')
-<div class="container mt-5">
-    <div class="mb-4">
-        <a href="{{ route('project.index') }}" class="btn btn-secondary">
-            <i class="fas fa-arrow-left"></i> Kembali
-        </a>
-    </div>
-    <div class="row justify-content-center g-4">
-        <div class="col-md-7">
-            <div class="card h-100 shadow-sm border-0">
-                <img src="{{ asset('images/' . $project->image) }}" alt="{{ $project->title }}"
-                    class="img-fluid h-100 w-100" style="min-height: 300px; object-fit: cover;">
+<div class="container mt-5 mb-5">
 
-            </div>
-        </div>
-        <div class="col-md-5">
-            <div class="card h-100 ">
-                <h5 class="card-title">Detail Project</h5>
-                <div class="card-body">
-                    <span
-                        class="badge {{ $project->status === 'Selesai' ? 'bg-success' : 'bg-warning' }}">{{ $project->status }}</span>
-                    <h5 class="card-title">{{ $project->title }}</h5>
-                    <p class="card-text">{{ $project->description }}</p>
-                </div>
-                <div class="card-footer bg-white border-0 pb-3">
-                    <div class="mb-2">
-                        <small class="text-muted">Tech: {{ $project->teknologi }}</small>
+    <a href="{{ route('project.index') }}"
+       class="btn btn-dark mb-4">
+        &larr; Kembali ke Produk
+    </a>
+
+    <div class="card shadow-sm">
+        <div class="row g-0">
+
+            <div class="col-md-5">
+                @if ($project->image)
+                    <img
+                        src="{{ asset('images/' . $project->image) }}"
+                        class="img-fluid rounded-start w-100"
+                        alt="{{ $project->title }}"
+                        style="height: 100%; min-height: 300px;
+                               object-fit: cover;"
+                    >
+                @else
+                    <div class="d-flex align-items-center
+                                justify-content-center bg-light"
+                         style="min-height: 300px;">
+                        <span class="text-secondary">
+                            Gambar belum tersedia
+                        </span>
                     </div>
+                @endif
+            </div>
+
+            <div class="col-md-7">
+                <div class="card-body p-4">
+
+                    <span class="badge mb-3"
+                          style="background-color: #dc3545;">
+                        {{ $project->status }}
+                    </span>
+
+                    <h2 class="fw-bold">
+                        {{ $project->title }}
+                    </h2>
+
+                    <hr>
+
+                    <h5 class="fw-bold">Deskripsi Produk</h5>
+
+                    <p class="text-secondary">
+                        {{ $project->description }}
+                    </p>
+
+                    <h5 class="fw-bold">Bahan dan Desain</h5>
+
+                    <p class="text-secondary">
+                        {{ $project->teknologi }}
+                    </p>
+
+                    <a href="{{ route('project.index') }}"
+                       class="btn btn-danger mt-3">
+                        Lihat Produk Lainnya
+                    </a>
+
                 </div>
             </div>
+
         </div>
     </div>
+
 </div>
 @endsection
